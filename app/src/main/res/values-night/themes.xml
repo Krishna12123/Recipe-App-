@@ -1,0 +1,8 @@
+<resources>
+    <style name="Base.Theme.RecipeApp"
+        parent="android:style/Theme.Material.Light.NoActionBar">
+    </style>
+
+    <style name="Theme.RecipeApp"
+        parent="Base.Theme.RecipeApp" />
+</resources>
