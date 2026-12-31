@@ -9,6 +9,7 @@ appcompat = "1.8.0"
 material = "1.14.0"
 activity = "1.13.1"
 constraintlayout = "2.2.2"
+kotlin = "2.2.10"
 
 # Compose
 composeBom = "2026.06.00"
@@ -36,3 +37,4 @@ androidx-activity-compose = { group = "androidx.activity", name = "activity-comp
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "composeCompiler" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
